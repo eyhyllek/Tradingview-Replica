@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background-main: #EBE9E4;          /* Warm linen background */
+  --color-background-surface: #F5F4F0;       /* Lighter warm paper color */
+  --color-background-subtle: #D9D7D2;        /* Darker warm linen accent */
+  --color-text-primary: #1A1A1A;             /* Rich off-black */
+  --color-text-secondary: #5C5A56;           /* Subtle dark charcoal */
+  --color-bull-green: #1E6B50;               /* Forest sage green */
+  --color-bear-red: #D14D28;                 /* Terracotta / Rust orange-red */
+  --color-surface-container: #E5E2DC;        /* Warm surface container */
+  --color-surface-container-highest: #CDC9C1;/* Darker surface container */
+  --color-primary-container: #1A1A1A;        /* Deep off-black signature buttons */
+  --color-on-surface: #1A1A1A;
+  --color-outline-variant: rgba(26, 26, 26, 0.15);
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+}
+
+@layer base {
+  body {
+    background-color: #EBE9E4;
+    color: #1A1A1A;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.ticker-scroll {
+  animation: scroll 40s linear infinite;
+}
+
+.ticker-scroll:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.glass-card {
+  background: #F5F4F0;
+  border: 1px solid rgba(26, 26, 26, 0.12);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+  border-radius: 4px;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+

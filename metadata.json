@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Community Ideas",
+  "description": "Explore community trading ideas, charts, highest volume stocks, and community trends with a high-fidelity TradingView interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
